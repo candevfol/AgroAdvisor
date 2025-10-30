@@ -4,11 +4,10 @@ Yield prediction
 
 Algorithm / Model Used: Random Forest Regressor
 
-Overall Accuracy: 0.96 
-
+Test r^2: 0.8636 
 
 Crop prediction 
 
 Algorithm / Model Used: GaussianNB
 
-Train accuracy :0.59 and Test accuracy: 0.59 
+Test accuracy :0.61 and Test accuracy: 0.61
