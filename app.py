@@ -13,9 +13,9 @@ app = Flask(__name__)
 app.config.from_pyfile('config/config.cfg')
 w = Weather(app.config)
 
-scaler = pickle.load(open('scaler.pkl', 'rb'))
-model = pickle.load(open('yield.pkl', 'rb'))
-crop = pickle.load(open('crop.pkl', 'rb'))
+scaler = pickle.load(open('model/scaler.pkl', 'rb'))
+model = pickle.load(open('model/yield.pkl', 'rb'))
+crop = pickle.load(open('model/crop.pkl', 'rb'))
 
 @app.route('/')
 def index():
@@ -92,4 +92,4 @@ def result_page():
         return redirect(url_for('homepage'))
  
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=True, port=8080)

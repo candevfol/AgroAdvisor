@@ -189,8 +189,13 @@
 			 
 	</form> 
 				
-		<p>Production would be <a href="#"> {{ prediction_text }} KGs</a></p>
-				<p>Yield would be <a href="#"> {{ yield_predictions }} KGs/acre</a></p>		
+		{% if error %}
+			<div class="alert alert-danger">{{ error }}</div>
+		{% endif %}
+		{% if prediction_text %}
+			<p>Production would be <a href="#"> {{ prediction_text }} KGs</a></p>
+			<p>Yield would be <a href="#"> {{ yield_predictions }} KGs/acre</a></p>
+		{% endif %}		
             
             <!-- /.row -->
         </div>
